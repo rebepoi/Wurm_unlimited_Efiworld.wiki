@@ -7,7 +7,7 @@ http://www.andrea.net/wurm/
 ### Name Generator:
 https://www.fantasynamegenerators.com/
 
-### WurmU Mod forum:
+### Mod forum:
 https://forum.wurmonline.com/index.php?/forum/258-unlimited-modding/
 
 ### Tips For GMS:
